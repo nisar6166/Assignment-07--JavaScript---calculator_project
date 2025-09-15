@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: blue;
+    padding: 1rem;
+    min-height: 100vh;
+
+}
+
+.calculator-container {
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    max-width: 25rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .3);
+    overflow: hidden;
+
+}
+
+.calculator-header {
+    background-color: rgb(134, 26, 118);
+    color: white;
+    text-align: center;
+    padding: 1rem;
+
+}
+
+.calculator-header h1 {
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+
+
+}
+
+
+.calculator-display {
+    padding: 20px;
+    background-color: rgb(255, 255, 255);
+    text-align: right;
+
+}
+
+.calculator-display input {
+    width: 100%;
+    background: transparent;
+    text-align: right;
+    font-size: 2rem;
+    color: rgb(3, 3, 38);
+    border: none;
+    outline: none;
+    padding: 10px 0;
+
+}
+
+.calculator-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 20px;
+
+}
+
+.btn {
+    border: none;
+    padding: 15px;
+    font-size: 1.2rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: rgb(3, 3, 38);
+
+}
+
+.btn:hover {
+    background-color: #e0e0e0;
+    transform: translateY(0);
+
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.operator {
+    background-color: rgb(64, 201, 121);
+    color: white;
+}
+
+.operator:hover {
+    background-color: rgb(10, 104, 49);
+}
+
+.equals {
+    background-color:rgb(147, 57, 192);
+    color: white;
+    grid-column: span 2;
+}
+
+.equals:hover {
+    background-color: rgb(98, 32, 132);
+}
+
+.clear {
+    background-color: #c0392b;
+    color: white;
+}
+.clear:hover {
+    background-color: #82251a;
+}
+
+.special {
+    background-color: rgb(255, 77, 122);
+    color: white;
+}
+.special:hover {
+    background-color: rgb(136, 54, 75);
+}
+
+.calculator-footer {
+    text-align: center;
+    padding: 15px;
+    background-color: rgb(202, 192, 177);
+    color: #646d6d;
+}
